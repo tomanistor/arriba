@@ -1,0 +1,4 @@
+[build.environment]
+  NODE_VERSION = "22"
+  # eslint 10 is outside eslint-plugin-import's peer range; the build does not run eslint
+  NPM_FLAGS = "--legacy-peer-deps"
